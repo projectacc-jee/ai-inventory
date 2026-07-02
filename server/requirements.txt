@@ -1,0 +1,5 @@
+Flask>=2.2,<4
+Flask-Cors>=4.0
+pandas>=2.2
+python-dotenv>=1.0
+httpx>=0.24

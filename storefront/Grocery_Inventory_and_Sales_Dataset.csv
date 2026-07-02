@@ -1,0 +1,11 @@
+Product_ID,Product_Name,Catagory,Stock_Quantity,Unit_Price,Description,Supplier_ID,Supplier_Name,Reorder_Level,Reorder_Quantity,Sales_Volume,Inventory_Turnover_Rate,Status
+1,Red Apples,Fruits,50,0.8,Fresh red apples from the valley,,,0,0,0,0.0,
+2,Whole Milk,Dairy,19,1.25,1 gallon whole milk,,,0,0,1,0.051,In Stock
+3,Large Eggs,Pantry,0,2.5,Free-range large eggs (12-pack),,,0,0,0,0.0,
+4,White Bread,Bakery,8,1.75,Sliced white sandwich bread,,,0,0,0,0.0,
+5,Cheddar Cheese,Dairy,2,4.5,8 oz sharp cheddar,,,0,0,1,0.4,Low Stock
+6,Banana,Fruits,99,0.3,Yellow ripe banana,,,0,0,1,0.01,In Stock
+7,Tomato,Produce,5,0.6,Red vine tomato,,,0,0,0,0.0,
+8,Olive Oil,Pantry,14,8.0,Extra virgin olive oil 500ml,,,0,0,1,0.069,In Stock
+9,Orange Juice,Beverages,0,3.0,100% orange juice,,,0,0,0,0.0,
+10,Butter,Dairy,12,2.75,Salted butter 1 lb,,,0,0,0,0.0,

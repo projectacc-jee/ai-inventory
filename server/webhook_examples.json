@@ -1,0 +1,48 @@
+{
+  "products_example": [
+    {
+      "product_id": "1",
+      "name": "Red Apples",
+      "category": "Fruits",
+      "price": 0.8,
+      "current_stock": 50,
+      "stock_status": "In Stock"
+    }
+  ],
+  "simulation_status_example": {
+    "days_elapsed": 3,
+    "total_orders": 42,
+    "products_at_risk": [
+      {"Product_ID": "5", "Product_Name": "Cheddar Cheese", "Stock_Quantity": 3, "Reorder_Level": 5}
+    ],
+    "active_reorder_alerts": [
+      {
+        "event": "REORDER_REQUIRED",
+        "product_id": "5",
+        "product_name": "Cheddar Cheese",
+        "current_stock": 3,
+        "predicted_demand": 2.4,
+        "reorder_quantity": 50,
+        "urgency": "MEDIUM",
+        "confidence": 0.67,
+        "supplier": "Best Dairy Ltd",
+        "reason": "Low Stock",
+        "simulation_day": 3,
+        "webhook_sent": {"ok": true, "status_code": 200}
+      }
+    ]
+  },
+  "reorder_event_example": {
+    "event": "REORDER_REQUIRED",
+    "product_id": "5",
+    "product_name": "Cheddar Cheese",
+    "current_stock": 3,
+    "predicted_demand": 2.4,
+    "reorder_quantity": 50,
+    "urgency": "MEDIUM",
+    "confidence": 0.67,
+    "supplier": "Best Dairy Ltd",
+    "reason": "Low Stock",
+    "simulation_day": 3
+  }
+}

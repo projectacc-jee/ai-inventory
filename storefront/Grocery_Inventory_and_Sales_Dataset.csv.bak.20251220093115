@@ -1,0 +1,11 @@
+ProductID,ProductName,Category,StockQuantity,UnitPrice,Description
+1,Red Apples,Fruits,50,0.8,Fresh red apples from the valley
+2,Whole Milk,Dairy,20,1.25,1 gallon whole milk
+3,Large Eggs,Pantry,0,2.5,Free-range large eggs (12-pack)
+4,White Bread,Bakery,8,1.75,Sliced white sandwich bread
+5,Cheddar Cheese,Dairy,3,4.5,8 oz sharp cheddar
+6,Banana,Fruits,100,0.3,Yellow ripe banana
+7,Tomato,Produce,5,0.6,Red vine tomato
+8,Olive Oil,Pantry,15,8.0,Extra virgin olive oil 500ml
+9,Orange Juice,Beverages,0,3.0,100% orange juice
+10,Butter,Dairy,12,2.75,Salted butter 1 lb
